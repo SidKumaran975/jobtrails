@@ -120,7 +120,6 @@ applications.
 - [30-minute application roadmap](docs/30_MINUTE_APPLICATION_SPRINTS.md)
 - [System design](docs/SYSTEM_DESIGN.md)
 - [Résumé assistant design](docs/RESUME_ASSISTANT.md)
-- [LinkedIn launch-post template](docs/LINKEDIN_POST.md)
 
 ## Current status
 
