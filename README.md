@@ -54,8 +54,8 @@ digest scheduling run in background threads while the server is active.
 Requirements: Python 3.11 or newer and Bash.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/jobtrail.git
-cd jobtrail
+git clone https://github.com/SidKumaran975/jobtrails.git
+cd jobtrails
 ./start.sh
 ```
 

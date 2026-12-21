@@ -24,6 +24,6 @@ a failed hard requirement. The user also performs every final employer submissio
 Built with Python, SQLite, HTML, CSS, and JavaScript, with automated regression tests
 covering connectors, matching, qualification, application workflows, and reliability.
 
-Repository: REPLACE_WITH_GITHUB_URL
+Repository: https://github.com/SidKumaran975/jobtrails
 
 #Python #SQLite #JavaScript #SoftwareEngineering #JobSearch #PrivacyEngineering
